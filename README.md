@@ -42,7 +42,10 @@ Users can create, connect, and simulate workflows using drag-and-drop nodes like
 3. Click "Run" to simulate workflow
 4. Decision nodes branch based on logic (true/false)
 5. Execution flow is logged in the browser console
+## ⚠️ Note
 
+This project intentionally uses mock APIs as per the case study requirement. 
+Backend persistence and authentication were not implemented since they were explicitly out of scope.
 ---
 
 ## 📦 Installation
@@ -52,3 +55,4 @@ git clone https://github.com/Soumya763/hr-workflow.git
 cd hr-workflow
 npm install
 npm run dev
+
