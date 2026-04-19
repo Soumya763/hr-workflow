@@ -1,16 +1,54 @@
-# React + Vite
+# HR Workflow Builder 🧩
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive visual workflow builder designed for HR processes.  
+Users can create, connect, and simulate workflows using drag-and-drop nodes like Start, Task, Decision, Approval, Automation, and End.
 
-Currently, two official plugins are available:
+🔗 Live Demo: https://hr-workflow-sigma.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Drag & drop node-based workflow creation
+- Multiple node types:
+  - Start
+  - Task
+  - Decision (with branching)
+  - Approval
+  - Automation
+  - End
+- Connect nodes visually
+- Workflow execution simulation (Run button)
+- Console logs to trace execution flow
+- Save & Load workflow structure (JSON-based)
+- Interactive UI using React Flow
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+- React.js
+- Vite
+- React Flow
+- JavaScript (ES6+)
+- HTML5 + CSS3
+
+---
+
+## 🧠 How It Works
+
+1. Add nodes from the sidebar
+2. Connect nodes using edges
+3. Click "Run" to simulate workflow
+4. Decision nodes branch based on logic (true/false)
+5. Execution flow is logged in the browser console
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/Soumya763/hr-workflow.git
+cd hr-workflow
+npm install
+npm run dev
